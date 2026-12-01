@@ -1,0 +1,626 @@
+{
+  "nodes": [
+    {
+      "id": "Amblyopia",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Axial Length Biometry",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Cataract",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Diabetic Retinopathy",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Digital Ergonomics",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Dry Eye",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Equipment Map",
+      "group": "04 Equipment"
+    },
+    {
+      "id": "Eye Development",
+      "group": "01 Themes"
+    },
+    {
+      "id": "Eye Diseases in Older Adults",
+      "group": "01 Themes"
+    },
+    {
+      "id": "Fundus Photography",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "GP and Allied Health Links",
+      "group": "05 Holistic Health Links"
+    },
+    {
+      "id": "Glaucoma",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Home",
+      "group": "00 Home"
+    },
+    {
+      "id": "How to build the graph",
+      "group": "06 How to build the graph"
+    },
+    {
+      "id": "Keratoconus",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Lifestyle Vision",
+      "group": "01 Themes"
+    },
+    {
+      "id": "Low-Dose Atropine",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Macular Degeneration",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Myopia",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Myopia Control Contact Lenses",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Myopia Control Spectacle Lenses",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Myopia Management",
+      "group": "01 Themes"
+    },
+    {
+      "id": "Neurodiversity and Vision",
+      "group": "05 Holistic Health Links"
+    },
+    {
+      "id": "Nutrition and Eye Health",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "OCT Imaging",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Orthokeratology",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Outdoor Time and Near Work",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "PTS Perimeter (REVO Visual Field)",
+      "group": "04 Equipment"
+    },
+    {
+      "id": "Progression Analysis",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "REVO FC (OCT + Fundus Camera)",
+      "group": "04 Equipment"
+    },
+    {
+      "id": "Red Light Therapy",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Refractive Errors",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Retinal Detachment",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Strabismus",
+      "group": "02 Conditions"
+    },
+    {
+      "id": "Structure and Function",
+      "group": "03 Tests and Treatments"
+    },
+    {
+      "id": "Visual Field Testing",
+      "group": "03 Tests and Treatments"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Amblyopia",
+      "target": "Eye Development"
+    },
+    {
+      "source": "Amblyopia",
+      "target": "Home"
+    },
+    {
+      "source": "Amblyopia",
+      "target": "Refractive Errors"
+    },
+    {
+      "source": "Amblyopia",
+      "target": "Strabismus"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "Eye Development"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "Home"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "Myopia"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "Axial Length Biometry",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Cataract",
+      "target": "Diabetic Retinopathy"
+    },
+    {
+      "source": "Cataract",
+      "target": "Eye Diseases in Older Adults"
+    },
+    {
+      "source": "Cataract",
+      "target": "Home"
+    },
+    {
+      "source": "Cataract",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "Eye Diseases in Older Adults"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "Fundus Photography"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "GP and Allied Health Links"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "Home"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Diabetic Retinopathy",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Digital Ergonomics",
+      "target": "Dry Eye"
+    },
+    {
+      "source": "Digital Ergonomics",
+      "target": "Home"
+    },
+    {
+      "source": "Digital Ergonomics",
+      "target": "Lifestyle Vision"
+    },
+    {
+      "source": "Digital Ergonomics",
+      "target": "Outdoor Time and Near Work"
+    },
+    {
+      "source": "Dry Eye",
+      "target": "Eye Diseases in Older Adults"
+    },
+    {
+      "source": "Dry Eye",
+      "target": "Home"
+    },
+    {
+      "source": "Dry Eye",
+      "target": "Lifestyle Vision"
+    },
+    {
+      "source": "Equipment Map",
+      "target": "Home"
+    },
+    {
+      "source": "Equipment Map",
+      "target": "PTS Perimeter (REVO Visual Field)"
+    },
+    {
+      "source": "Equipment Map",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Eye Development",
+      "target": "GP and Allied Health Links"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Home"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Myopia"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Neurodiversity and Vision"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Outdoor Time and Near Work"
+    },
+    {
+      "source": "Eye Development",
+      "target": "Strabismus"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "GP and Allied Health Links"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "Glaucoma"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "Home"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "Macular Degeneration"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Eye Diseases in Older Adults",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "Fundus Photography",
+      "target": "GP and Allied Health Links"
+    },
+    {
+      "source": "Fundus Photography",
+      "target": "Home"
+    },
+    {
+      "source": "Fundus Photography",
+      "target": "Macular Degeneration"
+    },
+    {
+      "source": "Fundus Photography",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Fundus Photography",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Glaucoma"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Home"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Neurodiversity and Vision"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Nutrition and Eye Health"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "GP and Allied Health Links",
+      "target": "Visual Field Testing"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "Home"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "PTS Perimeter (REVO Visual Field)"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "Structure and Function"
+    },
+    {
+      "source": "Glaucoma",
+      "target": "Visual Field Testing"
+    },
+    {
+      "source": "Home",
+      "target": "How to build the graph"
+    },
+    {
+      "source": "Home",
+      "target": "Keratoconus"
+    },
+    {
+      "source": "Home",
+      "target": "Lifestyle Vision"
+    },
+    {
+      "source": "Home",
+      "target": "Low-Dose Atropine"
+    },
+    {
+      "source": "Home",
+      "target": "Macular Degeneration"
+    },
+    {
+      "source": "Home",
+      "target": "Myopia"
+    },
+    {
+      "source": "Home",
+      "target": "Myopia Control Contact Lenses"
+    },
+    {
+      "source": "Home",
+      "target": "Myopia Control Spectacle Lenses"
+    },
+    {
+      "source": "Home",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Home",
+      "target": "Neurodiversity and Vision"
+    },
+    {
+      "source": "Home",
+      "target": "Nutrition and Eye Health"
+    },
+    {
+      "source": "Home",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Home",
+      "target": "Orthokeratology"
+    },
+    {
+      "source": "Home",
+      "target": "Outdoor Time and Near Work"
+    },
+    {
+      "source": "Home",
+      "target": "PTS Perimeter (REVO Visual Field)"
+    },
+    {
+      "source": "Home",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "Home",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Home",
+      "target": "Red Light Therapy"
+    },
+    {
+      "source": "Home",
+      "target": "Refractive Errors"
+    },
+    {
+      "source": "Home",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "Home",
+      "target": "Strabismus"
+    },
+    {
+      "source": "Home",
+      "target": "Structure and Function"
+    },
+    {
+      "source": "Home",
+      "target": "Visual Field Testing"
+    },
+    {
+      "source": "Keratoconus",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Keratoconus",
+      "target": "Refractive Errors"
+    },
+    {
+      "source": "Lifestyle Vision",
+      "target": "Refractive Errors"
+    },
+    {
+      "source": "Low-Dose Atropine",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Macular Degeneration",
+      "target": "Nutrition and Eye Health"
+    },
+    {
+      "source": "Macular Degeneration",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Macular Degeneration",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Myopia",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Myopia",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Myopia",
+      "target": "Refractive Errors"
+    },
+    {
+      "source": "Myopia",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "Myopia Control Contact Lenses",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Myopia Control Spectacle Lenses",
+      "target": "Myopia Management"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "Neurodiversity and Vision"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "OCT Imaging"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "Orthokeratology"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "Outdoor Time and Near Work"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "Red Light Therapy"
+    },
+    {
+      "source": "Myopia Management",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "OCT Imaging",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "OCT Imaging",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "OCT Imaging",
+      "target": "Structure and Function"
+    },
+    {
+      "source": "Orthokeratology",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "PTS Perimeter (REVO Visual Field)",
+      "target": "Progression Analysis"
+    },
+    {
+      "source": "PTS Perimeter (REVO Visual Field)",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "PTS Perimeter (REVO Visual Field)",
+      "target": "Structure and Function"
+    },
+    {
+      "source": "PTS Perimeter (REVO Visual Field)",
+      "target": "Visual Field Testing"
+    },
+    {
+      "source": "Progression Analysis",
+      "target": "REVO FC (OCT + Fundus Camera)"
+    },
+    {
+      "source": "REVO FC (OCT + Fundus Camera)",
+      "target": "Retinal Detachment"
+    },
+    {
+      "source": "REVO FC (OCT + Fundus Camera)",
+      "target": "Structure and Function"
+    },
+    {
+      "source": "Refractive Errors",
+      "target": "Strabismus"
+    },
+    {
+      "source": "Structure and Function",
+      "target": "Visual Field Testing"
+    }
+  ]
+}
